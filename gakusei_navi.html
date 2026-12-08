@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>学生情報ナビ</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;
+}
+
+body{
+    background:#f6f7f8;
+    color:#111;
+}
+
+/* Hero */
+.hero{
+    max-width:1200px;
+    margin:auto;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.badge{
+    display:inline-block;
+    padding:10px 18px;
+    background:white;
+    border:1px solid #e5e5e5;
+    border-radius:999px;
+    font-size:14px;
+    margin-bottom:30px;
+}
+
+.hero h1{
+    font-size:72px;
+    font-weight:900;
+    line-height:1.1;
+    margin-bottom:30px;
+}
+
+.hero p{
+    max-width:800px;
+    margin:auto;
+    color:#666;
+    font-size:28px;
+    line-height:1.8;
+}
+
+/* Search */
+
+.search-box{
+    margin-top:50px;
+    display:flex;
+    justify-content:center;
+}
+
+.search-wrapper{
+    width:100%;
+    max-width:900px;
+    background:white;
+    border-radius:20px;
+    padding:12px;
+    display:flex;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+}
+
+.search-wrapper input{
+    flex:1;
+    border:none;
+    font-size:18px;
+    padding:16px;
+    outline:none;
+}
+
+.search-wrapper button{
+    background:black;
+    color:white;
+    border:none;
+    border-radius:14px;
+    width:110px;
+    cursor:pointer;
+    font-weight:700;
+    font-size:16px;
+}
+
+/* Cards */
+
+.cards{
+    max-width:1200px;
+    margin:60px auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.card{
+    height:420px;
+    border-radius:32px;
+    overflow:hidden;
+    position:relative;
+    background-size:cover;
+    background-position:center;
+}
+
+.card::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(
+        to top,
+        rgba(0,0,0,.85),
+        rgba(0,0,0,.4),
+        rgba(0,0,0,.2)
+    );
+}
+
+.card-content{
+    position:absolute;
+    left:28px;
+    bottom:30px;
+    z-index:10;
+    color:white;
+}
+
+.tag{
+    display:inline-block;
+    background:#d7ff00;
+    color:black;
+    font-weight:700;
+    padding:8px 14px;
+    border-radius:999px;
+    margin-bottom:20px;
+    font-size:14px;
+}
+
+.tag.life{
+    background:#3758ff;
+    color:white;
+}
+
+.card h2{
+    font-size:56px;
+    margin-bottom:12px;
+}
+
+.card p{
+    font-size:20px;
+    margin-bottom:18px;
+}
+
+.chips{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-bottom:20px;
+}
+
+.chips span{
+    border:1px solid rgba(255,255,255,.4);
+    padding:8px 12px;
+    border-radius:999px;
+    font-size:14px;
+}
+
+.card-link{
+    font-size:22px;
+    font-weight:700;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+.hero h1{
+    font-size:48px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.cards{
+    grid-template-columns:1fr;
+    padding:0 20px;
+}
+
+.card{
+    height:360px;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<section class="hero">
+
+<div class="badge">
+✈ 全国10都市・学生のための情報ナビ
+</div>
+
+<h1>
+学生の「遊び場」も、<br>
+「私生活」も。
+</h1>
+
+<p>
+激安グルメ・デートスポット・クラブ・シーシャから、
+奨学金・国の学生支援制度・就職活動まで。
+全国の主要都市の情報を学生の目線でまとめました。
+</p>
+
+<div class="search-box">
+<div class="search-wrapper">
+<input type="text"
+placeholder="エリア・店名で探す（例：渋谷 シーシャ）">
+<button>検索</button>
+</div>
+</div>
+
+</section>
+
+<section class="cards">
+
+<div class="card"
+style="background-image:url('https://images.unsplash.com/photo-1540959733332-eab4deabeeaf');">
+
+<div class="card-content">
+
+<span class="tag">PLAY</span>
+
+<h2>遊び</h2>
+
+<p>今日行く店を、いま決める。</p>
+
+<div class="chips">
+<span>激安グルメ</span>
+<span>デート</span>
+<span>クラブ・シーシャ</span>
+</div>
+
+<div class="card-link">
+遊び場を探す →
+</div>
+
+</div>
+
+</div>
+
+<div class="card"
+style="background-image:url('https://images.unsplash.com/photo-1521587760476-6c12a4b040da');">
+
+<div class="card-content">
+
+<span class="tag life">LIFE</span>
+
+<h2>私生活</h2>
+
+<p>お金と将来の不安を、情報で減らす。</p>
+
+<div class="chips">
+<span>奨学金</span>
+<span>国の支援制度</span>
+<span>就活</span>
+</div>
+
+<div class="card-link">
+制度と記事を読む →
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>
